@@ -1,0 +1,8 @@
+services:
+  thesis:
+    extends:
+      file: ${THESIS_MOUNTS_FILE:-mounts.default.yaml}
+      service: local
+    image: texlive/texlive:latest
+    volumes:
+      - ..:/workspaces/TeXBridge

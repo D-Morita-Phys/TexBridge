@@ -1,0 +1,23 @@
+{
+  "git.openRepositoryInParentFolders": "never",
+  "gitdoc.enabled": false,
+  "latex-workshop.latex.autoBuild.run": "onSave",
+  "latex-workshop.latex.tools": [
+    {
+      "name": "texbridge-latexmk",
+      "command": "latexmk",
+      "args": [
+        "-r",
+        "%WORKSPACE_FOLDER%/latex/.latexmkrc",
+        "-interaction=nonstopmode",
+        "%DOC%"
+      ]
+    }
+  ],
+  "latex-workshop.latex.recipes": [
+    {
+      "name": "TeXBridge (upLaTeX → PDF)",
+      "tools": ["texbridge-latexmk"]
+    }
+  ]
+}

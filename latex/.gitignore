@@ -1,0 +1,14 @@
+# Local manuscripts, figures and generated files stay out of the template.
+/*
+!/.gitignore
+!/.latexmkrc
+!/main.tex
+!/preamble.tex
+!/authorInfo.tex
+!/contents/
+!/Bibliography/
+
+/contents/*
+!/contents/Sample.tex
+/Bibliography/*
+!/Bibliography/thesis.bib

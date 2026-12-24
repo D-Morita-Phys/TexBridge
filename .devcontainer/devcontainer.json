@@ -1,0 +1,22 @@
+{
+    "name": "TeXBridge",
+    "workspaceFolder": "/workspaces/TeXBridge",
+    "dockerComposeFile": "compose.yaml",
+    "service": "thesis",
+    "overrideCommand": true,
+    "features": {
+        "ghcr.io/devcontainers/features/common-utils:2.7.1": {},
+        "ghcr.io/devcontainers/features/git:1.3.8": {}
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "James-Yu.latex-workshop",
+                "vsls-contrib.gitdoc",
+                "mhutchie.git-graph",
+                "openai.chatgpt",
+                "GitHub.copilot-chat"
+            ]
+        }
+    }
+}

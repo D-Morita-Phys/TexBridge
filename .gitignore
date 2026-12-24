@@ -1,0 +1,31 @@
+# Only the template, build tools and shared configuration belong in this repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/.devcontainer/
+!/.github/
+!/.vscode/
+!/scripts/
+!/latex/
+
+/.devcontainer/*
+!/.devcontainer/compose.yaml
+!/.devcontainer/devcontainer.json
+!/.devcontainer/devcontainer-lock.json
+!/.devcontainer/mounts.default.yaml
+
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/build-thesis.yml
+
+/.vscode/*
+!/.vscode/settings.json
+
+/scripts/*
+!/scripts/build_thesis.sh
+!/scripts/build_chapters.sh
+!/scripts/check_bibliography.py
+
+# See latex/.gitignore for the list of sample inputs.

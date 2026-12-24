@@ -1,0 +1,56 @@
+\documentclass[../main.tex]{subfiles}
+
+\begin{document}
+\chapter{Uniform motion}
+
+For an object moving at constant velocity \(v\) from the origin, the
+position \(x\) at time \(t\) is
+\begin{equation}
+  x = vt.
+  \label{eq:position}
+\end{equation}
+Tab.~\ref{tab:positions} lists the positions calculated from
+Eq.~(\ref{eq:position}) for \(v = 2\,\mathrm{m/s}\).
+Fig.~\ref{fig:motion} shows the same positions along the axis of motion.
+
+\begin{table}[htbp]
+  \centering
+  \caption{Time \(t\) and position \(x\) at a constant velocity of
+    \(2\,\mathrm{m/s}\).}
+  \label{tab:positions}
+  \begin{tabular}{@{}rr@{}}
+    \toprule
+    \(t\) (\(\mathrm{s}\)) & \(x\) (\(\mathrm{m}\)) \\
+    \midrule
+    0 & 0 \\
+    1 & 2 \\
+    2 & 4 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+  \centering
+  \setlength{\unitlength}{1mm}
+  \begin{picture}(90,13)
+    \put(5,9){\vector(1,0){80}}
+    \multiput(10,9)(30,0){3}{\circle*{2}}
+    \put(10,3){\makebox(0,0){\(0\)}}
+    \put(40,3){\makebox(0,0){\(2\)}}
+    \put(70,3){\makebox(0,0){\(4\)}}
+    \put(85,3){\makebox(0,0){\(x\) (\(\mathrm{m}\))}}
+  \end{picture}
+  \caption{The dots mark the positions \(x\) at \(0\), \(1\), and
+    \(2\,\mathrm{s}\), from left to right. The arrow points in the
+    direction of motion.}
+  \label{fig:motion}
+\end{figure}
+
+\section*{組版について}
+全体版と章別版のビルド手順はプロジェクトの手引き~\citep{texbridge}に示す。
+
+\ifSubfilesClassLoaded{%
+  \bibliographystyle{plainnat}
+  \bibliography{../Bibliography/thesis}
+}{}
+\end{document}
