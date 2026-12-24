@@ -26,6 +26,5 @@
 /scripts/*
 !/scripts/build_thesis.sh
 !/scripts/build_chapters.sh
-!/scripts/check_bibliography.py
 
 # See latex/.gitignore for the list of sample inputs.

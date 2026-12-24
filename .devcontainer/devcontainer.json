@@ -13,9 +13,7 @@
             "extensions": [
                 "James-Yu.latex-workshop",
                 "vsls-contrib.gitdoc",
-                "mhutchie.git-graph",
-                "openai.chatgpt",
-                "GitHub.copilot-chat"
+                "mhutchie.git-graph"
             ]
         }
     }
